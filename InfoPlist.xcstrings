@@ -1,0 +1,224 @@
+{
+  "sourceLanguage" : "zh-Hans",
+  "strings" : {
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Eric Wi-Fi Display"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "NSAudioCaptureUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemaudio wird nur übertragen, wenn „Systemaudio teilen“ aktiviert ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "System audio is sent only when Share System Audio is selected."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le son du système n’est transmis que si vous cochez « Partager le son du système »."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звук передаётся только при включённом параметре «Передавать звук системы»."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅在勾选共享系统声音后传输系统音频。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "只有在勾選「分享系統音訊」後才會傳送系統音訊。"
+          }
+        }
+      }
+    },
+    "NSLocalNetworkUsageDescription" : {
+      "comment" : "Privacy - Local Network Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App verbindet sich mit dem gewählten TV oder Projektor und überträgt das ausgewählte Bild und den Ton."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Connect to the TV or projector you choose and send the selected video and audio."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’app se connecte au téléviseur ou au projecteur de votre choix pour transmettre l’image et le son sélectionnés."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение подключается к выбранному ТВ или проектору для передачи выбранного изображения и звука."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "与选择的电视或投影仪建立无线显示连接，传输你选择的画面和声音。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "連接所選的電視或投影機，傳送您選擇的畫面和聲音。"
+          }
+        }
+      }
+    },
+    "NSLocationUsageDescription" : {
+      "comment" : "Privacy - Location Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bei der Displaysuche benötigt die App den Standortzugriff, um WLAN-Namen und Gerätekennungen von macOS zu lesen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "While searching for displays, the app uses location access to read Wi-Fi network names and device identifiers provided by macOS."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lors de la recherche d’écrans, la localisation permet de lire les noms de réseaux Wi-Fi et les identifiants d’appareils fournis par macOS."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "При поиске дисплеев доступ к геопозиции нужен для чтения названий сетей Wi-Fi и идентификаторов устройств, которые предоставляет macOS."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "仅在查找无线显示器时使用，用于读取 macOS 提供的 Wi-Fi 网络名称和设备标识。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "僅在尋找無線顯示器時使用，以讀取 macOS 提供的 Wi-Fi 網路名稱和裝置識別碼。"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "comment" : "Privacy - Location When In Use Usage Description",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Netzwerknamen und Kennungen von Wi-Fi Direct-Geräten in der Nähe lesen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Read the network names and identifiers of nearby Wi-Fi Direct devices."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lire les noms de réseaux et les identifiants des appareils Wi-Fi Direct à proximité."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступ к названиям сетей и идентификаторам ближайших устройств Wi-Fi Direct."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允许读取附近 Wi-Fi Direct 设备的网络名称和标识。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "允許讀取附近 Wi-Fi Direct 裝置的網路名稱和識別碼。"
+          }
+        }
+      }
+    },
+    "NSScreenCaptureUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das gewählte Fenster oder den Bildschirm mit dem ausgewählten Display teilen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share the window or screen you choose with the selected display."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager la fenêtre ou l’écran de votre choix avec l’écran sélectionné."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показ выбранного окна или экрана на указанном дисплее."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向选择的显示器共享指定窗口或屏幕。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將所選的視窗或螢幕分享到指定的顯示器。"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

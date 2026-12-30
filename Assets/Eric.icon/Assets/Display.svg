@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <path d="M212 406V348A94 94 0 0 1 306 254H718A94 94 0 0 1 812 348V628A94 94 0 0 1 718 722H568
+           A29 29 0 0 1 568 664H718A36 36 0 0 0 754 628V348A36 36 0 0 0 718 312H306A36 36 0 0 0 270 348V406
+           A29 29 0 0 1 212 406Z"
+        transform="translate(512 512) scale(1.2) translate(-512 -512)"
+        fill="#fff"/>
+</svg>

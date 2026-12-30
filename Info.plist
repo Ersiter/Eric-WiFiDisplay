@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>SUFeedURL</key><string>https://github.com/Ersiter/Eric-WiFiDisplay/releases/latest/download/appcast.xml</string>
+<key>SUPublicEDKey</key><string>xuH/W/dFCHvjva2a0FJe9TrWqvhLHfGIxP+Z8S1if1c=</string>
+<key>SUEnableAutomaticChecks</key><false/>
+<key>SURequireSignedFeed</key><true/>
+<key>SURequireFeedBundleIdentifier</key><true/>
+<key>SUVerifyUpdateBeforeExtraction</key><true/>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleExecutable</key><string>EricWiFiDisplay</string>
+<key>CFBundleName</key><string>Eric Wi-Fi Display</string>
+<key>CFBundleIdentifier</key><string>com.ersiter.WiFiDisplay</string>
+<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+<key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSLocationUsageDescription</key><string>仅在查找无线显示器时使用，用于读取 macOS 提供的 Wi-Fi 网络名称和设备标识。</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>允许读取附近 Wi-Fi Direct 设备的网络名称和标识。</string>
+<key>NSLocalNetworkUsageDescription</key><string>与选择的电视或投影仪建立无线显示连接，传输你选择的画面和声音。</string>
+<key>NSScreenCaptureUsageDescription</key><string>向选择的显示器共享指定窗口或屏幕。</string>
+<key>NSAudioCaptureUsageDescription</key><string>仅在勾选共享系统声音后传输系统音频。</string>
+</dict>
+</plist>
